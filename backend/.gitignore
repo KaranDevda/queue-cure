@@ -1,0 +1,6 @@
+queue_cure.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
