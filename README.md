@@ -1,8 +1,30 @@
+<p align="center">
+  <img src="docs/media/banner.webp" width="100%" alt="Queue Cure banner: live clinic queues, not paper tokens">
+</p>
+
 # Queue Cure
+
+<p>
+  <img src="https://img.shields.io/badge/React-18-2f7fd1?style=flat-square&logo=react&logoColor=white" alt="React 18">
+  <img src="https://img.shields.io/badge/Flask-3-334155?style=flat-square&logo=flask&logoColor=white" alt="Flask 3">
+  <img src="https://img.shields.io/badge/Socket.IO-live-111111?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO live">
+  <img src="https://img.shields.io/badge/SQLite-built_in-0f5a8a?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite built in">
+</p>
 
 Real-time clinic queue management system. Replace paper tokens with live visibility into waiting times for both reception staff and patients.
 
 Reception adds patients and calls the next one from a dashboard. Patients type their token number into the Waiting Room page and see their position and estimated wait update live, with no page refresh.
+
+## See it
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/reception.webp" width="100%" alt="Receptionist dashboard with the live queue"><br><b>Reception</b><br>Add patients, call the next one, set the consultation time.</td>
+    <td width="50%"><img src="docs/media/waiting-room.webp" width="100%" alt="Waiting room page tracking token 4"><br><b>Waiting room</b><br>A patient follows their token and sees the wait change.</td>
+  </tr>
+</table>
+
+Patient names in the screenshots are invented.
 
 ## How it works
 
